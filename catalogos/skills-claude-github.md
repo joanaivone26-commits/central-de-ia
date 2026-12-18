@@ -12,6 +12,7 @@ Atualizado em: 18 de dezembro de 2026.
 | Marketing Psychology | https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology | Psicologia do consumidor, vieses, persuasão e conversão | Skill específica dentro do repositório Marketing Skills. |
 | Marketing Skills | https://github.com/coreyhaines31/marketingskills | Conjunto de skills para marketing, conteúdo, SEO e conversão | Repositório com várias skills; não é uma única skill. |
 | Anthropic Skills | https://github.com/anthropics/skills | Exemplos e skills para fluxos de trabalho com Claude | Repositório amplo da Anthropic. |
+| Frontend Design | https://github.com/anthropics/skills/tree/main/skills/frontend-design | Criação de interfaces frontend com atenção a design, layout e acabamento visual | Skill específica oficial da Anthropic; conferir instruções e compatibilidade antes de instalar. |
 | Matt Pocock Skills | https://github.com/mattpocock/skills | Skills e fluxos voltados a engenharia de software | Repositório amplo; explorar as pastas antes de instalar. |
 | Impeccable | https://github.com/pbakaus/impeccable | Design e qualidade de interfaces | Verificar requisitos e compatibilidade no README. |
 | Superpowers | https://github.com/obra/superpowers | Fluxos estruturados de desenvolvimento, planejamento e testes | Verificar instalação e compatibilidade no README. |
