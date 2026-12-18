@@ -2,7 +2,7 @@
 
 > Catálogo de referências para consulta e instalação. Esta curadoria salva links e instruções de origem; não copia o código-fonte dos repositórios de terceiros.
 
-Atualizado em: 9 de dezembro de 2026.
+Atualizado em: 18 de dezembro de 2026.
 
 ## Skills e projetos selecionados
 
@@ -15,6 +15,7 @@ Atualizado em: 9 de dezembro de 2026.
 | Matt Pocock Skills | https://github.com/mattpocock/skills | Skills e fluxos voltados a engenharia de software | Repositório amplo; explorar as pastas antes de instalar. |
 | Impeccable | https://github.com/pbakaus/impeccable | Design e qualidade de interfaces | Verificar requisitos e compatibilidade no README. |
 | Superpowers | https://github.com/obra/superpowers | Fluxos estruturados de desenvolvimento, planejamento e testes | Verificar instalação e compatibilidade no README. |
+| Blog Chart | https://github.com/AgriciDaniel/claude-blog/tree/main/skills/blog-chart | Criação de gráficos para conteúdo de blog | Skill específica dentro do repositório claude-blog; conferir requisitos e instruções no README/arquivos da skill. |
 
 ## Instalação
 
